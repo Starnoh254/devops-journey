@@ -7,3 +7,6 @@
 - `cat --` -  I used this command to get file contents of a filename with spaces . Use with quotes.
 - `ls -a` - I used this command to get a hidden file
 - `find` -  I used the find command to search for a specific file  i.e `find . -type f -size 1033c ! -executable` . I used this command to search my current folder and every subfolder inside it for a non-executable file that is exactly 1,033 bytes in size
+ - `find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null` - I used this command to find the file with the owner `bandit7` , the group `bandit6` and the size `33 bytes`.
+- `cat data.txt | grep millionth` - I used `grep` and the pipe operator `|` to find the password next to the word `millionth`
+- `sort data.txt | uniq -u` - I used `sort` , the pipe operator and `uniq -u` to show only unique lines - lines that appear only once in the entire file.
